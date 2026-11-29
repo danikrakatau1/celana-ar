@@ -449,7 +449,9 @@ export default {
     const primary = domains[0];
 
     // --- gerbang anti-bot (aktif hanya bila secret Turnstile terpasang) ---
-    if (env.TURNSTILE_SECRET) {
+    // GERBANG DIMATIKAN SEMENTARA 29 Nov 2026 atas perintah user (lepas total).
+    // Untuk menyalakan lagi: hapus "false && " di baris bawah ini.
+    if (false && env.TURNSTILE_SECRET) {
       if (url.pathname === "/__gate") {
         if (isBotUA(request)) return botWall();
         const to = url.searchParams.get("to") || "/";
