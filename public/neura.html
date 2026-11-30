@@ -6,7 +6,7 @@
 <title>Temp Mail NEURA, Email Sementara Gratis Tanpa Daftar</title>
 <meta name="description" content="Temp Mail edisi NEURA: alamat email sementara gratis untuk verifikasi dan daftar layanan. Instan tanpa daftar, email terhapus otomatis setelah 2 jam.">
 <meta name="theme-color" content="#06070b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Ccircle cx='12' cy='12' r='9' stroke='%23d8b878' stroke-width='1.6'/%3E%3Ccircle cx='12' cy='12' r='2.6' fill='%23f5e0b0'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23e3c07f' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 27L15 13L25 20L32 18.8L39 20L49 13L49 27L47.1 37.1L41.4 44.8L32 50L22.6 44.8L16.9 37.1Z' stroke-width='3.4'/%3E%3Cpath d='M20.7 30.6L24 28.1L27.3 30.6M36.7 30.6L40 28.1L43.3 30.6' stroke-width='2.4'/%3E%3C/g%3E%3Cpath d='M29.6 35.8L34.4 35.8L32 38.6Z' fill='%23f5e0b0'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -45,17 +45,21 @@ a{color:var(--gold2)}
 header.site{border-bottom:1px solid var(--line)}
 .site-in{max-width:880px;margin:0 auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.brand-mark{width:30px;height:30px;border:1px solid var(--gold);border-radius:50%;position:relative;display:grid;place-items:center;flex:none}
-.brand-mark::before,.brand-mark::after{content:"";position:absolute;background:var(--gold)}
-.brand-mark::before{width:1px;height:100%}
-.brand-mark::after{width:100%;height:1px}
-.brand-mark span{width:7px;height:7px;background:var(--gold2);border-radius:50%;position:relative;z-index:1}
+.brand-cat{width:36px;height:36px;flex:none}
 .brand-name{font-family:var(--mono);font-size:13px;letter-spacing:.28em;text-transform:uppercase}
 .brand-name em{font-style:normal;color:var(--gold)}
 .site-links{display:flex;gap:22px;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
 .site-links a{color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:color .25s var(--ease),border-color .25s var(--ease)}
 .site-links a:hover{color:var(--gold2);border-color:var(--gold)}
-.hero{padding:56px 0 8px}
+.hero{padding:56px 0 8px;position:relative}
+.orbit{position:absolute;top:6px;right:-30px;width:300px;height:300px;pointer-events:none;opacity:.5}
+.orbit .ring{fill:none;stroke:rgba(216,184,120,.28);stroke-width:1}
+.orbit .ring2{stroke:rgba(255,255,255,.10)}
+.orbit .core{fill:var(--gold2)}
+.orbit .spin{transform-origin:150px 150px;animation:orbitspin 46s linear infinite}
+.orbit .spin2{transform-origin:150px 150px;animation:orbitspin 74s linear infinite reverse}
+@keyframes orbitspin{to{transform:rotate(360deg)}}
+@media(max-width:640px){.orbit{width:200px;height:200px;right:-60px;top:0;opacity:.35}}
 .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px;margin:0 0 18px}
 .kicker::before{content:"";width:34px;height:1px;background:var(--gold);flex:none}
 h1{margin:0;font-family:var(--display);font-weight:500;font-size:clamp(2.4rem,6.5vw,3.6rem);line-height:1.04;letter-spacing:-.02em}
@@ -130,6 +134,7 @@ input[type=text]:focus{border-color:var(--gold);outline:none}
 .note{margin-top:26px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:.92rem;display:grid;gap:8px}
 .note p{margin:0}
 footer.site{border-top:1px solid var(--line);margin-top:56px}
+.wordmark{font-family:var(--display);font-weight:600;font-size:clamp(3.4rem,14vw,7rem);line-height:1;text-align:center;color:transparent;-webkit-text-stroke:1px rgba(216,184,120,.35);letter-spacing:.08em;padding:34px 0 6px;user-select:none}
 .site-in-foot{max-width:880px;margin:0 auto;padding:22px 20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
 .site-in-foot a{color:var(--muted);text-decoration:none}
 .site-in-foot a:hover{color:var(--gold2)}
@@ -176,7 +181,24 @@ footer.site{border-top:1px solid var(--line);margin-top:56px}
 <header class="site">
   <div class="site-in">
     <a class="brand" href="https://anif-jajal.eu.cc/" aria-label="NEURA, kembali ke beranda">
-      <span class="brand-mark" aria-hidden="true"><span></span></span>
+      <svg class="brand-cat" viewBox="0 0 64 64" role="img" aria-label="Logo kucing MEOW">
+        <g fill="none" stroke="#e3c07f" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15.0 27.0L15.0 13.0L25.0 20.0L25.6 19.8L27.3 19.3L29.1 19.0L30.8 18.8L32.0 18.8L33.2 18.8L34.9 19.0L36.7 19.3L38.4 19.8L39.0 20.0L49.0 13.0L49.0 27.0L48.9 29.8L48.5 32.4L47.9 34.8L47.1 37.1L46.0 39.3L44.8 41.2L43.2 43.1L41.4 44.8L39.4 46.3L37.2 47.7L34.7 48.9L32.0 50.0L29.3 48.9L26.8 47.7L24.6 46.3L22.6 44.8L20.8 43.1L19.2 41.2L18.0 39.3L16.9 37.1L16.1 34.8L15.5 32.4L15.1 29.8L15.0 27.0Z" stroke-width="3"/>
+          <g stroke-width="2.1">
+            <path d="M18.6 17.8L23.4 22.6"/>
+            <path d="M45.4 17.8L40.6 22.6"/>
+            <path d="M20.7 30.6L21.6 29.0L24.0 28.1L26.4 29.0L27.3 30.6"/>
+            <path d="M36.7 30.6L37.6 29.0L40.0 28.1L42.4 29.0L43.3 30.6"/>
+            <path d="M31.9 39.5L30.1 40.8L28.3 39.5"/>
+            <path d="M35.7 39.5L33.9 40.8L32.1 39.5"/>
+            <path d="M7.0 33.5L16.5 34.5"/>
+            <path d="M8.0 38.5L16.5 37.5"/>
+            <path d="M57.0 33.5L47.5 34.5"/>
+            <path d="M56.0 38.5L47.5 37.5"/>
+          </g>
+        </g>
+        <path d="M29.6 35.8L34.4 35.8L32.0 38.6Z" fill="#f5e0b0"/>
+      </svg>
       <span class="brand-name">NEURA <em>Temp Mail</em></span>
     </a>
     <nav class="site-links" aria-label="Tautan situs">
@@ -187,13 +209,21 @@ footer.site{border-top:1px solid var(--line);margin-top:56px}
 </header>
 <main class="wrap">
   <section class="hero">
+    <svg class="orbit" viewBox="0 0 300 300" aria-hidden="true">
+      <circle class="ring" cx="150" cy="150" r="58"/>
+      <circle class="ring ring2" cx="150" cy="150" r="96"/>
+      <circle class="ring" cx="150" cy="150" r="134"/>
+      <g class="spin"><circle class="core" cx="150" cy="92" r="3.5"/></g>
+      <g class="spin2"><circle class="core" cx="246" cy="150" r="2.6" opacity=".7"/></g>
+      <circle class="core" cx="150" cy="150" r="5"/>
+    </svg>
     <p class="kicker">Ruang Surat</p>
     <h1>Alamat sementara,<br><span class="gold">tanpa daftar.</span></h1>
     <p class="lead">Pakai alamat ini untuk verifikasi dan pendaftaran layanan. Email masuk muncul otomatis di kotak masuk, lalu terhapus sendiri setelah 2 jam.</p>
   </section>
 
   <section class="panel" aria-labelledby="addrLabel">
-    <p class="panel-label" id="addrLabel"><span>Alamat kamu</span><span id="clock" aria-hidden="true"></span></p>
+    <p class="panel-label" id="addrLabel"><span>01 / Alamat kamu</span><span id="clock" aria-hidden="true"></span></p>
     <div class="addr-row">
       <div class="addr-box"><span id="addr">memuat</span></div>
       <button type="button" class="btn primary" id="copyBtn" onclick="copyAddr()">Salin alamat</button>
@@ -210,7 +240,7 @@ footer.site{border-top:1px solid var(--line);margin-top:56px}
   </section>
 
   <section class="panel" aria-labelledby="inboxLabel">
-    <p class="panel-label" id="inboxLabel"><span>Kotak masuk</span><span class="count"><b id="count">0</b> email</span></p>
+    <p class="panel-label" id="inboxLabel"><span>02 / Kotak masuk</span><span class="count"><b id="count">0</b> email</span></p>
     <div class="inbox-head">
       <div class="search-wrap">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.34-4.34"/></svg>
@@ -230,6 +260,7 @@ footer.site{border-top:1px solid var(--line);margin-top:56px}
   </div>
 </main>
 <footer class="site">
+  <div class="wordmark" aria-hidden="true">NEURA</div>
   <div class="site-in-foot">
     <span>NEURA, atlas kosmik</span>
     <span><a href="https://anif-jajal.eu.cc/">anif-jajal.eu.cc</a> · <a href="/">moai.my.id</a></span>
@@ -464,7 +495,8 @@ const knownIds = new Set();
 const freshIds = new Set();
 let muted = localStorage.getItem("tm_mute") === "1";
 function emptyHTML(){
-  return '<div class="empty"><span class="big">' + icon("inbox", 48) + '</span>' +
+  const cat = '<svg width="54" height="54" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#e3c07f" stroke-linecap="round" stroke-linejoin="round"><path d="M15.0 27.0L15.0 13.0L25.0 20.0L27.3 19.3L30.8 18.8L33.2 18.8L36.7 19.3L39.0 20.0L49.0 13.0L49.0 27.0L48.5 32.4L47.1 37.1L44.8 41.2L41.4 44.8L37.2 47.7L32.0 50.0L26.8 47.7L22.6 44.8L19.2 41.2L16.9 37.1L15.5 32.4L15.0 27.0Z" stroke-width="3"/><g stroke-width="2.1"><path d="M20.7 30.6L21.6 29.0L24.0 28.1L26.4 29.0L27.3 30.6"/><path d="M36.7 30.6L37.6 29.0L40.0 28.1L42.4 29.0L43.3 30.6"/><path d="M7.0 33.5L16.5 34.5"/><path d="M57.0 33.5L47.5 34.5"/></g></g><path d="M29.6 35.8L34.4 35.8L32.0 38.6Z" fill="#f5e0b0"/></svg>';
+  return '<div class="empty"><span class="big">' + cat + '</span>' +
     '<p>Belum ada email masuk.<br>Kirim ke alamat di atas, email muncul di sini otomatis.</p></div>';
 }
 function paint(){
