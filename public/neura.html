@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temp Mail NEURA, Email Sementara Gratis Tanpa Daftar</title>
+<meta name="description" content="Temp Mail edisi NEURA: alamat email sementara gratis untuk verifikasi dan daftar layanan. Instan tanpa daftar, email terhapus otomatis setelah 2 jam.">
+<meta name="theme-color" content="#06070b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Ccircle cx='12' cy='12' r='9' stroke='%23d8b878' stroke-width='1.6'/%3E%3Ccircle cx='12' cy='12' r='2.6' fill='%23f5e0b0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#06070b; --bg2:#0a0c13; --panel:#0b0e16; --panel2:#0e121d;
+  --ink:#f2f0ea; --muted:#9aa1b5; --faint:#6b7288;
+  --gold:#d8b878; --gold2:#f5e0b0;
+  --line:rgba(255,255,255,.10); --line2:rgba(216,184,120,.28);
+  --danger:#e07a6a; --ok:#8fd0a8;
+  --display:'Cormorant Garamond',Georgia,serif;
+  --sans:'Inter',system-ui,-apple-system,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:#08090d}
+button{cursor:pointer;font-family:inherit}
+button:disabled{cursor:not-allowed}
+a{color:var(--gold2)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+/* Latar atlas: titik bintang statis, motif identitas NEURA */
+.stars{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(1px 1px at 12% 22%,rgba(245,224,176,.55),transparent 60%),
+  radial-gradient(1px 1px at 78% 12%,rgba(255,255,255,.4),transparent 60%),
+  radial-gradient(1.5px 1.5px at 88% 44%,rgba(245,224,176,.35),transparent 60%),
+  radial-gradient(1px 1px at 30% 68%,rgba(255,255,255,.3),transparent 60%),
+  radial-gradient(1px 1px at 55% 85%,rgba(245,224,176,.3),transparent 60%),
+  radial-gradient(1px 1px at 6% 88%,rgba(255,255,255,.25),transparent 60%),
+  radial-gradient(60% 40% at 50% -10%,rgba(216,184,120,.07),transparent 70%),
+  var(--bg)}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px 72px}
+header.site{border-bottom:1px solid var(--line)}
+.site-in{max-width:880px;margin:0 auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:30px;height:30px;border:1px solid var(--gold);border-radius:50%;position:relative;display:grid;place-items:center;flex:none}
+.brand-mark::before,.brand-mark::after{content:"";position:absolute;background:var(--gold)}
+.brand-mark::before{width:1px;height:100%}
+.brand-mark::after{width:100%;height:1px}
+.brand-mark span{width:7px;height:7px;background:var(--gold2);border-radius:50%;position:relative;z-index:1}
+.brand-name{font-family:var(--mono);font-size:13px;letter-spacing:.28em;text-transform:uppercase}
+.brand-name em{font-style:normal;color:var(--gold)}
+.site-links{display:flex;gap:22px;font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.site-links a{color:var(--muted);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:color .25s var(--ease),border-color .25s var(--ease)}
+.site-links a:hover{color:var(--gold2);border-color:var(--gold)}
+.hero{padding:56px 0 8px}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px;margin:0 0 18px}
+.kicker::before{content:"";width:34px;height:1px;background:var(--gold);flex:none}
+h1{margin:0;font-family:var(--display);font-weight:500;font-size:clamp(2.4rem,6.5vw,3.6rem);line-height:1.04;letter-spacing:-.02em}
+h1 .gold{color:var(--gold2)}
+.lead{color:var(--muted);max-width:56ch;margin:18px 0 0;font-size:1.02rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:26px}
+.panel-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--faint);margin:0 0 14px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.addr-row{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}
+.addr-box{flex:1 1 300px;background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:16px 18px;display:flex;align-items:center;min-height:60px;overflow:hidden}
+#addr{font-family:var(--mono);font-weight:700;font-size:clamp(.98rem,3.4vw,1.3rem);letter-spacing:.01em;word-break:break-all;line-height:1.35}
+#addr .dom{color:var(--gold)}
+.btn{border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:10px;padding:12px 18px;font-size:.92rem;font-weight:500;display:inline-flex;align-items:center;gap:8px;min-height:48px;transition:border-color .25s var(--ease),background .25s var(--ease),color .25s var(--ease)}
+.btn:hover{border-color:var(--gold);color:var(--gold2)}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:#141005;font-weight:600}
+.btn.primary:hover{background:var(--gold2);color:#141005}
+.btn.done{background:var(--ok);border-color:var(--ok);color:#0c1a11}
+.btn svg{flex:none}
+.spin svg{animation:spin .7s linear}
+@keyframes spin{to{transform:rotate(360deg)}}
+.shake{animation:shake .5s var(--ease)}
+@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-14deg)}40%{transform:rotate(11deg)}60%{transform:rotate(-7deg)}80%{transform:rotate(4deg)}}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:stretch}
+.controls .grow{flex:1 1 220px;display:flex;gap:10px}
+input[type=text]{background:var(--bg2);border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:12px 14px;font-size:.95rem;font-family:var(--mono);min-height:48px;width:100%}
+input[type=text]::placeholder{color:var(--faint)}
+input[type=text]:focus{border-color:var(--gold);outline:none}
+.dom-wrap{position:relative}
+.dom-btn{display:inline-flex;align-items:center;gap:8px;background:var(--bg2);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:12px 14px;font-family:var(--mono);font-size:.9rem;min-height:48px;transition:border-color .25s var(--ease)}
+.dom-btn:hover{border-color:var(--gold)}
+.dom-btn .chev{transition:transform .25s var(--ease)}
+.dom-btn.open .chev{transform:rotate(180deg)}
+.dom-list{position:absolute;top:calc(100% + 8px);left:0;z-index:40;min-width:240px;max-width:min(320px,86vw);max-height:300px;overflow:auto;background:var(--panel2);border:1px solid var(--line2);border-radius:12px;padding:6px;display:none;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.dom-list.open{display:block}
+.dom-opt{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;color:var(--ink);font-family:var(--mono);font-size:.88rem;padding:10px 12px;border-radius:8px;min-height:44px}
+.dom-opt:hover{background:rgba(216,184,120,.10)}
+.dom-opt.sel{color:var(--gold2)}
+.hint{color:var(--faint);font-size:.86rem;margin:14px 0 0}
+.inbox-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.inbox-head .spacer{flex:1}
+.count{font-family:var(--mono);font-size:.85rem;color:var(--muted)}
+.count b{color:var(--gold2);font-size:1.05rem}
+.search-wrap{position:relative;flex:1 1 200px}
+.search-wrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--faint);pointer-events:none}
+.search-wrap input{padding-left:38px;font-family:var(--sans)}
+.icon-btn{width:48px;height:48px;display:grid;place-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--ink);transition:border-color .25s var(--ease),color .25s var(--ease)}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold2)}
+#list{margin-top:18px;display:flex;flex-direction:column;gap:10px}
+.mail{position:relative;display:flex;gap:14px;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 44px 18px 16px;text-align:left;width:100%;color:var(--ink);animation:rise .5s var(--ease) both;transition:border-color .25s var(--ease)}
+.mail:hover{border-color:var(--line2)}
+.mail.fresh{border-color:var(--gold)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:1rem;color:#0b0d12;flex:none}
+.minfo{flex:1;min-width:0}
+.mfrom{font-weight:600;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.msubj{color:var(--ink);font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mprev{color:var(--faint);font-size:.84rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mright{text-align:right;flex:none}
+.mdate{font-family:var(--mono);font-size:.74rem;color:var(--faint);white-space:nowrap}
+.cd{display:inline-flex;align-items:center;gap:4px;font-family:var(--mono);font-size:.72rem;color:var(--gold);margin-top:4px}
+.delbtn{position:absolute;top:10px;right:10px;width:32px;height:32px;display:grid;place-items:center;background:none;border:0;border-radius:8px;color:var(--faint);transition:color .2s var(--ease),background .2s var(--ease)}
+.delbtn:hover{color:var(--danger);background:rgba(224,122,106,.12)}
+.expbar{position:absolute;left:16px;right:16px;bottom:8px;height:2px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden}
+.expbar i{display:block;height:100%;background:var(--gold);opacity:.55}
+.empty{border:1px dashed var(--line2);border-radius:12px;padding:40px 20px;text-align:center;color:var(--muted)}
+.empty .big{color:var(--gold);display:block;margin-bottom:12px}
+.empty p{margin:0}
+.skel{border:1px solid var(--line);border-radius:12px;padding:18px 16px;background:var(--bg2)}
+.skel div{height:12px;border-radius:6px;background:rgba(255,255,255,.07);margin:8px 0;animation:pulse 1.2s ease-in-out infinite}
+.skel div:last-child{width:55%}
+@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+.note{margin-top:26px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:.92rem;display:grid;gap:8px}
+.note p{margin:0}
+footer.site{border-top:1px solid var(--line);margin-top:56px}
+.site-in-foot{max-width:880px;margin:0 auto;padding:22px 20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.site-in-foot a{color:var(--muted);text-decoration:none}
+.site-in-foot a:hover{color:var(--gold2)}
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:flex-end;justify-content:center;background:rgba(3,4,7,.72)}
+.modal.open{display:flex}
+.sheet{background:var(--panel);border:1px solid var(--line2);border-bottom:0;border-radius:18px 18px 0 0;width:100%;max-width:820px;max-height:92vh;overflow:auto;padding:26px;animation:sheetup .35s var(--ease)}
+@keyframes sheetup{from{transform:translateY(26px);opacity:.4}to{transform:none;opacity:1}}
+@media(min-width:720px){.modal{align-items:center;padding:24px}.sheet{border-radius:18px;border-bottom:1px solid var(--line2)}}
+.sheet-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+#mSubj{font-family:var(--display);font-weight:600;font-size:1.55rem;line-height:1.2;margin:0}
+.mclose{width:44px;height:44px;display:grid;place-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:10px;color:var(--ink);flex:none}
+.mclose:hover{border-color:var(--gold);color:var(--gold2)}
+.mwho{display:flex;gap:12px;align-items:center;margin-top:18px}
+.mwho .avatar{width:40px;height:40px}
+#mFrom{font-weight:600}
+#mTo{color:var(--faint);font-size:.85rem;font-family:var(--mono);word-break:break-all}
+#mMeta{margin-top:12px;display:grid;gap:4px;color:var(--muted);font-size:.86rem}
+.mrow{display:inline-flex;gap:8px;align-items:center}
+.mrow svg{color:var(--gold);flex:none}
+#mCode{margin-top:18px;border:1px solid var(--line2);background:rgba(216,184,120,.06);border-radius:12px;padding:16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.mc-label{display:inline-flex;gap:8px;align-items:center;color:var(--muted);font-size:.88rem}
+.mc-code{font-family:var(--mono);font-weight:700;font-size:1.5rem;letter-spacing:.14em;color:var(--gold2)}
+.mc-copy{margin-left:auto}
+#mBody{margin-top:18px;border-top:1px solid var(--line);padding-top:18px;white-space:pre-wrap;word-break:break-word;font-size:.95rem;color:var(--ink)}
+#mBody.html{white-space:normal;padding:0;border:0}
+.mailframe{width:100%;height:52vh;border:1px solid var(--line);border-radius:12px;background:#fff}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:var(--panel2);border:1px solid var(--line2);color:var(--ink);padding:12px 20px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease);z-index:90;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:560px){
+  .panel{padding:20px 16px}
+  .hero{padding-top:40px}
+  .addr-row .btn{flex:1}
+  .mail{padding-right:40px}
+  .mright{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<header class="site">
+  <div class="site-in">
+    <a class="brand" href="https://anif-jajal.eu.cc/" aria-label="NEURA, kembali ke beranda">
+      <span class="brand-mark" aria-hidden="true"><span></span></span>
+      <span class="brand-name">NEURA <em>Temp Mail</em></span>
+    </a>
+    <nav class="site-links" aria-label="Tautan situs">
+      <a href="https://anif-jajal.eu.cc/">NEURA</a>
+      <a href="/">Moai</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Ruang Surat</p>
+    <h1>Alamat sementara,<br><span class="gold">tanpa daftar.</span></h1>
+    <p class="lead">Pakai alamat ini untuk verifikasi dan pendaftaran layanan. Email masuk muncul otomatis di kotak masuk, lalu terhapus sendiri setelah 2 jam.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="addrLabel">
+    <p class="panel-label" id="addrLabel"><span>Alamat kamu</span><span id="clock" aria-hidden="true"></span></p>
+    <div class="addr-row">
+      <div class="addr-box"><span id="addr">memuat</span></div>
+      <button type="button" class="btn primary" id="copyBtn" onclick="copyAddr()">Salin alamat</button>
+    </div>
+    <div class="controls">
+      <div class="dom-wrap" id="domsel"></div>
+      <button type="button" class="btn" onclick="newAddr()">Alamat acak baru</button>
+      <div class="grow">
+        <input type="text" id="prefix" placeholder="nama sendiri" aria-label="Nama alamat sendiri" autocomplete="off" maxlength="30">
+        <button type="button" class="btn" onclick="useCustom()">Pakai nama</button>
+      </div>
+    </div>
+    <p class="hint">Alamat yang sama juga berlaku di <a href="/">moai.my.id</a>. Ganti domain kapan saja, nama di depan tanda @ tetap sama.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="inboxLabel">
+    <p class="panel-label" id="inboxLabel"><span>Kotak masuk</span><span class="count"><b id="count">0</b> email</span></p>
+    <div class="inbox-head">
+      <div class="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.34-4.34"/></svg>
+        <input type="text" id="q" placeholder="Cari pengirim atau subjek" aria-label="Cari email" oninput="paint()">
+      </div>
+      <button type="button" class="icon-btn" id="refreshBtn" onclick="manualRefresh()" aria-label="Muat ulang kotak masuk" title="Muat ulang">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+      </button>
+      <button type="button" class="icon-btn" id="muteBtn" onclick="toggleMute()" aria-label="Suara notifikasi" title="Suara notifikasi"></button>
+    </div>
+    <div id="list" aria-live="polite"></div>
+  </section>
+
+  <div class="note">
+    <p>Email yang masuk ke alamat sementara ini hanya bisa dibaca dari halaman ini dan terhapus otomatis setelah 2 jam. Jangan pakai untuk akun penting yang butuh pemulihan kata sandi jangka panjang.</p>
+    <p>Versi utama dengan pilihan domain lengkap ada di <a href="/">moai.my.id</a>. Halaman ini adalah edisi NEURA dengan mesin yang sama.</p>
+  </div>
+</main>
+<footer class="site">
+  <div class="site-in-foot">
+    <span>NEURA, atlas kosmik</span>
+    <span><a href="https://anif-jajal.eu.cc/">anif-jajal.eu.cc</a> · <a href="/">moai.my.id</a></span>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mSubj">
+  <div class="sheet">
+    <div class="sheet-top">
+      <h2 id="mSubj"></h2>
+      <button type="button" class="mclose" onclick="closeModal()" aria-label="Tutup email">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div class="mwho">
+      <div class="avatar" id="mAvatar">?</div>
+      <div>
+        <div id="mFrom"></div>
+        <div id="mTo"></div>
+      </div>
+    </div>
+    <div id="mMeta"></div>
+    <div id="mCode" hidden></div>
+    <div id="mBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+/* Temp Mail edisi NEURA. Mesin sama dengan moai.my.id: API /api/domains, /api/inbox, /api/read, /api/delete. */
+const ICONS = {
+  "bell": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />",
+  "bell-off": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742\" /> <path d=\"m2 2 20 20\" /> <path d=\"M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05\" />",
+  "check": "<path d=\"M20 6 9 17l-5-5\" />",
+  "copy": "<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\" /> <path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\" />",
+  "inbox": "<polyline points=\"22 12 16 12 14 15 10 15 8 12 2 12\" /> <path d=\"M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\" />",
+  "key-round": "<path d=\"M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z\" /> <circle cx=\"16.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" />",
+  "send": "<path d=\"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z\" /> <path d=\"m21.854 2.147-10.94 10.939\" />",
+  "timer": "<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /> <line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /> <circle cx=\"12\" cy=\"14\" r=\"8\" />",
+  "trash-2": "<path d=\"M10 11v6\" /> <path d=\"M14 11v6\" /> <path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\" /> <path d=\"M3 6h18\" /> <path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\" />"
+};
+function icon(name, size){
+  const inner = ICONS[name] || "";
+  return '<svg width="' + (size||18) + '" height="' + (size||18) + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;display:block">' + inner + "</svg>";
+}
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let DOMAINS = ["moai.my.id"];
+let domain = localStorage.getItem("tm_dom");
+let address = localStorage.getItem("tm_addr");
+function rand(){ return Math.random().toString(36).slice(2,10); }
+function esc(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+if(!domain) domain = "moai.my.id";
+if(!address || address.split("@")[1] !== domain){ address = rand() + "@" + domain; localStorage.setItem("tm_addr", address); }
+fetch("/api/domains").then(function(r){ return r.json(); }).then(function(d){
+  if(d && d.domains && d.domains.length){
+    DOMAINS = d.domains;
+    if(DOMAINS.indexOf(domain) === -1){
+      domain = DOMAINS[0]; address = rand() + "@" + domain;
+      localStorage.setItem("tm_dom", domain); localStorage.setItem("tm_addr", address);
+      renderAddr(true);
+    }
+    renderDomSel(); load();
+  }
+}).catch(function(){ renderDomSel(); });
+function renderDomSel(){
+  var wrap = document.getElementById("domsel");
+  wrap.innerHTML =
+    '<button type="button" class="dom-btn" id="domBtn" aria-haspopup="listbox" aria-expanded="false">' +
+      '<span>' + esc(domain) + '</span>' +
+      '<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>' +
+    '</button>' +
+    '<div class="dom-list" id="domList" role="listbox" aria-label="Pilih domain">' +
+      DOMAINS.map(function(d){
+        return '<button type="button" class="dom-opt' + (d === domain ? ' sel' : '') + '" role="option" aria-selected="' + (d === domain) + '" data-dom="' + esc(d) + '"><span>' + esc(d) + '</span>' + (d === domain ? '<span aria-hidden="true">&#10003;</span>' : '') + '</button>';
+      }).join("") +
+    '</div>';
+  var btn = document.getElementById("domBtn");
+  var list = document.getElementById("domList");
+  btn.addEventListener("click", function(e){ e.stopPropagation(); toggleDomList(); });
+  list.addEventListener("click", function(e){
+    var t = e.target.closest("[data-dom]");
+    if(!t) return;
+    var d = t.getAttribute("data-dom");
+    closeDomList();
+    if(d !== domain) setDomain(d);
+  });
+}
+function toggleDomList(force){
+  var btn = document.getElementById("domBtn"), list = document.getElementById("domList");
+  if(!btn || !list) return;
+  var open = typeof force === "boolean" ? force : !list.classList.contains("open");
+  list.classList.toggle("open", open);
+  btn.classList.toggle("open", open);
+  btn.setAttribute("aria-expanded", open ? "true" : "false");
+  if(open){ var sel = list.querySelector(".dom-opt.sel"); if(sel) sel.scrollIntoView({ block: "nearest" }); }
+}
+function closeDomList(){ toggleDomList(false); }
+document.addEventListener("click", function(e){
+  var w = document.getElementById("domsel");
+  if(w && !w.contains(e.target)) closeDomList();
+});
+function setDomain(d){
+  const local = address.split("@")[0];
+  domain = d; address = local + "@" + d;
+  localStorage.setItem("tm_dom", d); localStorage.setItem("tm_addr", address);
+  resetInboxState(); renderDomSel(); renderAddr(true); load(); toast("Domain diganti: " + d);
+}
+function toast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(function(){ t.classList.remove("show"); }, 2200);
+}
+function manualRefresh(){
+  const b = document.getElementById("refreshBtn");
+  b.classList.remove("spin"); void b.offsetWidth; b.classList.add("spin");
+  load();
+}
+function scramble(el, text){
+  if(reducedMotion){ renderAddr(false); return; }
+  const chars = "abcdefghijklmnopqrstuvwxyz0123456789";
+  const local = text.split("@")[0], dom = "@" + text.split("@")[1];
+  let frame = 0; const total = 26;
+  const iv = setInterval(function(){
+    frame++;
+    const p = frame / total, n = Math.floor(local.length * p);
+    let out = local.slice(0, n);
+    for(let i = n; i < local.length; i++) out += chars[Math.floor(Math.random()*chars.length)];
+    el.innerHTML = esc(out) + '<span class="dom">' + esc(dom) + "</span>";
+    if(frame >= total){
+      el.innerHTML = esc(local) + '<span class="dom">' + esc(dom) + "</span>";
+      clearInterval(iv);
+    }
+  }, 26);
+}
+function renderAddr(animate){
+  const el = document.getElementById("addr");
+  if(animate) scramble(el, address);
+  else { const p = address.split("@"); el.innerHTML = esc(p[0]) + '<span class="dom">@' + esc(p[1]) + "</span>"; }
+}
+function copyText(text, done){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+  } else fallbackCopy(text, done);
+}
+function fallbackCopy(text, done){
+  const ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); done(); }catch(e){}
+  document.body.removeChild(ta);
+}
+function copyAddr(){
+  copyText(address, function(){
+    toast("Alamat disalin ke clipboard");
+    const b = document.getElementById("copyBtn");
+    if(!b.classList.contains("done")){
+      const old = b.innerHTML; b.classList.add("done"); b.innerHTML = icon("check", 16) + " Tersalin";
+      setTimeout(function(){ b.classList.remove("done"); b.innerHTML = old; }, 1600);
+    }
+  });
+}
+function copyCode(code){
+  copyText(code, function(){ toast("Kode disalin: " + code); });
+}
+function newAddr(){
+  address = rand() + "@" + domain;
+  localStorage.setItem("tm_addr", address);
+  resetInboxState(); renderAddr(true); load(); toast("Alamat baru dibuat");
+}
+function useCustom(){
+  const p = document.getElementById("prefix").value.trim().toLowerCase().replace(/[^a-z0-9._-]/g,"");
+  if(!p){ toast("Isi nama dulu ya"); return; }
+  address = p + "@" + domain;
+  localStorage.setItem("tm_addr", address);
+  document.getElementById("prefix").value = "";
+  resetInboxState(); renderAddr(true); load(); toast("Alamat dipakai");
+}
+document.getElementById("prefix").addEventListener("keydown", function(e){ if(e.key === "Enter") useCustom(); });
+function avatarGrad(from){
+  let h = 0; for(let i = 0; i < from.length; i++) h = (h*31 + from.charCodeAt(i)) % 360;
+  return "linear-gradient(135deg,hsl(" + h + ",45%,62%),hsl(" + ((h+40)%360) + ",40%,46%))";
+}
+function initialOf(from){
+  const m = /([a-zA-Z0-9])/.exec(from);
+  return m ? m[1].toUpperCase() : "?";
+}
+function splitFrom(from){
+  const s = String(from || "").trim();
+  const m = s.match(/^"?([^"<]*?)"?\s*<([^>]+)>\s*$/);
+  if(m) return { name: (m[1] || m[2]).trim(), addr: m[2].trim() };
+  return { name: s || "(tidak dikenal)", addr: "" };
+}
+function parseMailDate(v){
+  if(v === undefined || v === null || v === "") return null;
+  if(typeof v === "number") return v;
+  const t = Date.parse(String(v).trim());
+  if(!isNaN(t)) return t;
+  const m = String(v).match(/(\d{1,2})\s+([A-Za-z]{3,})\s+(\d{4})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?/);
+  if(m){
+    const mon = {jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11}[m[2].slice(0,3).toLowerCase()];
+    if(mon !== undefined) return Date.UTC(+m[3], mon, +m[1], +m[4], +m[5], +(m[6] || 0));
+  }
+  return null;
+}
+const DTF = new Intl.DateTimeFormat("id-ID", { timeZone: "Asia/Jakarta", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
+function wibParts(ms){
+  const o = {};
+  DTF.formatToParts(new Date(ms)).forEach(function(p){ o[p.type] = p.value; });
+  return o;
+}
+function fmtFull(ms){
+  const o = wibParts(ms);
+  return o.day + " " + o.month + " " + o.year + " pukul " + o.hour + "." + o.minute + "." + o.second + " WIB";
+}
+function fmtList(ms, fallbackMs){
+  const t = ms || fallbackMs;
+  if(!t) return "";
+  const diff = Date.now() - t;
+  if(diff > -60000 && diff < 60000) return "baru saja";
+  if(diff > 0 && diff < 3600000) return Math.max(1, Math.floor(diff / 60000)) + " mnt lalu";
+  if(diff > 0 && diff < 86400000) return Math.floor(diff / 3600000) + " jam lalu";
+  const o = wibParts(t);
+  return o.day + " " + o.month + " " + o.hour + "." + o.minute;
+}
+function skeleton(){
+  let h = "";
+  for(let i = 0; i < 3; i++) h += '<div class="skel"><div></div><div></div></div>';
+  document.getElementById("list").innerHTML = h;
+}
+let firstLoad = true;
+let cacheEmails = [];
+const knownIds = new Set();
+const freshIds = new Set();
+let muted = localStorage.getItem("tm_mute") === "1";
+function emptyHTML(){
+  return '<div class="empty"><span class="big">' + icon("inbox", 48) + '</span>' +
+    '<p>Belum ada email masuk.<br>Kirim ke alamat di atas, email muncul di sini otomatis.</p></div>';
+}
+function paint(){
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const list = document.getElementById("list");
+  document.getElementById("count").textContent = cacheEmails.length;
+  const emails = q ? cacheEmails.filter(function(e){ return (e.from + " " + e.subject).toLowerCase().indexOf(q) !== -1; }) : cacheEmails;
+  if(!emails.length){
+    list.innerHTML = cacheEmails.length ? '<div class="empty"><p>Tidak ketemu.<br>Coba kata kunci lain.</p></div>' : emptyHTML();
+    return;
+  }
+  list.innerHTML = emails.map(function(e, i){
+    const fresh = freshIds.has(e.id) ? " fresh" : "";
+    const f = splitFrom(e.from);
+    const ms = parseMailDate(e.date);
+    const recv = e.expiresAt ? e.expiresAt - 7200000 : null;
+    const when = fmtList(ms, recv);
+    return '<button type="button" class="mail' + fresh + '" style="animation-delay:' + (i*60) + 'ms" onclick="readMail(\'' + e.id + '\')" aria-label="Baca email dari ' + esc(f.name) + '">' +
+    '<span class="avatar" style="background:' + avatarGrad(e.from) + '">' + esc(initialOf(f.name)) + '</span>' +
+    '<span class="minfo"><span class="mfrom">' + esc(f.name) + '</span><br>' +
+    '<span class="msubj">' + esc(e.subject) + '</span>' +
+    (e.preview ? '<br><span class="mprev">' + esc(e.preview) + '</span>' : '') + '</span>' +
+    '<span class="mright"><span class="mdate">' + esc(when) + '</span>' +
+    (e.expiresAt ? '<br><span class="cd" data-exp="' + e.expiresAt + '">' + icon("timer", 11) + '<span class="cdt"></span></span>' : '') + '</span>' +
+    '<span class="delbtn" role="button" tabindex="0" aria-label="Hapus email" onclick="event.stopPropagation();deleteMail(\'' + e.id + '\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();event.stopPropagation();deleteMail(\'' + e.id + '\')}">' + icon("trash-2", 14) + '</span>' +
+    (e.expiresAt ? '<span class="expbar"><i data-expbar="' + e.expiresAt + '"></i></span>' : '') + '</button>';
+  }).join("");
+}
+function ding(){
+  if(muted) return;
+  try{
+    const AC = window.AudioContext || window.webkitAudioContext;
+    const ctx = new AC();
+    [[880, 0], [1318, 0.12]].forEach(function(pair){
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.connect(g); g.connect(ctx.destination);
+      o.type = "sine"; o.frequency.value = pair[0];
+      const t = ctx.currentTime + pair[1];
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.22, t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + 0.45);
+      o.start(t); o.stop(t + 0.5);
+    });
+  }catch(e){}
+}
+function renderMute(){
+  document.getElementById("muteBtn").innerHTML = icon(muted ? "bell-off" : "bell", 17);
+}
+function toggleMute(){
+  muted = !muted;
+  localStorage.setItem("tm_mute", muted ? "1" : "0");
+  renderMute();
+  toast(muted ? "Suara notifikasi mati" : "Suara notifikasi nyala");
+}
+async function deleteMail(id){
+  try{
+    const r = await fetch("/api/delete?address=" + encodeURIComponent(address) + "&id=" + encodeURIComponent(id), { method: "DELETE" });
+    const j = await r.json();
+    if(j.ok){
+      knownIds.delete(id); freshIds.delete(id);
+      cacheEmails = cacheEmails.filter(function(e){ return e.id !== id; });
+      paint(); toast("Email dihapus");
+    } else toast("Gagal menghapus");
+  }catch(e){ toast("Gagal menghapus"); }
+}
+function resetInboxState(){
+  knownIds.clear(); freshIds.clear(); cacheEmails = [];
+  const q = document.getElementById("q"); if(q) q.value = "";
+}
+async function load(){
+  if(firstLoad) skeleton();
+  try{
+    const r = await fetch("/api/inbox?address=" + encodeURIComponent(address));
+    const j = await r.json();
+    let hasNew = false;
+    (j.emails || []).forEach(function(e){
+      if(!knownIds.has(e.id)){
+        knownIds.add(e.id);
+        if(!firstLoad){ freshIds.add(e.id); hasNew = true; }
+      }
+    });
+    cacheEmails = j.emails || [];
+    paint();
+    if(hasNew){
+      ding(); toast("Email baru masuk");
+      const bell = document.getElementById("muteBtn");
+      bell.classList.remove("shake"); void bell.offsetWidth; bell.classList.add("shake");
+      setTimeout(function(){ freshIds.clear(); paint(); }, 2500);
+    }
+  }catch(e){
+    if(firstLoad) document.getElementById("list").innerHTML = '<div class="empty"><p>Gagal memuat. Cek koneksi lalu muat ulang.</p></div>';
+  }
+  firstLoad = false;
+}
+setInterval(function(){
+  const now = Date.now();
+  const els = document.querySelectorAll(".cd[data-exp]");
+  for(let i = 0; i < els.length; i++){
+    const exp = parseInt(els[i].getAttribute("data-exp"), 10) || 0;
+    let s = Math.max(0, Math.floor((exp - now) / 1000));
+    const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), ss = s % 60;
+    const span = els[i].querySelector(".cdt");
+    if(span) span.textContent = h + ":" + (m < 10 ? "0" + m : m) + ":" + (ss < 10 ? "0" + ss : ss);
+  }
+  const bars = document.querySelectorAll(".expbar i[data-expbar]");
+  for(let i = 0; i < bars.length; i++){
+    const exp = parseInt(bars[i].getAttribute("data-expbar"), 10) || 0;
+    const pct = Math.max(0, Math.min(100, (exp - now) / 7200000 * 100));
+    bars[i].style.width = pct + "%";
+  }
+}, 1000);
+function extractCode(subject, body){
+  const hay = String(subject || "") + "\n" + String(body || "");
+  let m = hay.match(/\b(\d{3})[- ](\d{3})\b/);
+  if(m) return m[1] + "-" + m[2];
+  m = hay.match(/(?:code|kode|otp|verifikasi|verification|pin|confirm)/i);
+  if(m){
+    const after = hay.slice(m.index, m.index + 120);
+    const c = after.match(/\b(\d{4,8})\b/);
+    if(c && !/^(19|20)\d{2}$/.test(c[1])) return c[1];
+  }
+  m = hay.match(/\b(\d{6})\b/);
+  if(m) return m[1];
+  m = hay.match(/\b(\d{4})\b/);
+  if(m && !/^(19|20)\d{2}$/.test(m[1])) return m[1];
+  return "";
+}
+async function readMail(id){
+  let j;
+  try{
+    const r = await fetch("/api/read?address=" + encodeURIComponent(address) + "&id=" + encodeURIComponent(id));
+    j = await r.json();
+  }catch(e){ toast("Gagal membuka email"); return; }
+  if(j.error){ toast("Email tidak ditemukan atau sudah kedaluwarsa"); load(); return; }
+  document.getElementById("mSubj").textContent = j.subject;
+  const f = splitFrom(j.from);
+  const av = document.getElementById("mAvatar");
+  av.textContent = initialOf(f.name);
+  av.style.background = avatarGrad(j.from);
+  document.getElementById("mFrom").textContent = f.name;
+  document.getElementById("mTo").textContent = (f.addr ? f.addr + " ke " : "untuk ") + (j.to || address);
+  let meta = "";
+  const sentMs = parseMailDate(j.date);
+  if(j.date) meta += '<span class="mrow">' + icon("send", 13) + "<span>Terkirim: " + esc(sentMs ? fmtFull(sentMs) : String(j.date)) + "</span></span>";
+  if(j.receivedAt) meta += '<span class="mrow">' + icon("inbox", 13) + "<span>Diterima: " + esc(fmtFull(j.receivedAt)) + "</span></span>";
+  document.getElementById("mMeta").innerHTML = meta;
+  const code = extractCode(j.subject, j.body || "");
+  const mc = document.getElementById("mCode");
+  if(code){
+    mc.hidden = false;
+    mc.innerHTML = '<span class="mc-label">' + icon("key-round", 15) + " Kode verifikasi</span>" +
+      '<span class="mc-code">' + esc(code) + "</span>" +
+      '<button type="button" class="btn mc-copy" onclick="copyCode(\'' + esc(code) + '\')">' + icon("copy", 14) + " Salin kode</button>";
+  } else {
+    mc.hidden = true;
+    mc.innerHTML = "";
+  }
+  const mb = document.getElementById("mBody");
+  if(j.html){
+    mb.classList.add("html");
+    mb.textContent = "";
+    const ifr = document.createElement("iframe");
+    ifr.className = "mailframe";
+    ifr.setAttribute("sandbox", "");
+    ifr.setAttribute("title", "Isi email");
+    ifr.srcdoc = "<!DOCTYPE html><html><head><meta charset=\"utf-8\">" +
+      "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">" +
+      "<style>html,body{margin:0;padding:0;background:#ffffff}body{font-family:Arial,Helvetica,sans-serif;padding:16px;box-sizing:border-box;color:#111827}img{max-width:100%!important;height:auto!important}table{max-width:100%!important}a{color:#2563eb}</style>" +
+      "</head><body>" + j.html + "</body></html>";
+    mb.appendChild(ifr);
+  } else {
+    mb.classList.remove("html");
+    mb.textContent = j.body || "(kosong)";
+  }
+  document.getElementById("modal").classList.add("open");
+  document.body.style.overflow = "hidden";
+}
+function closeModal(){
+  document.getElementById("modal").classList.remove("open");
+  document.body.style.overflow = "";
+}
+document.getElementById("modal").addEventListener("click", function(e){ if(e.target === this) closeModal(); });
+document.addEventListener("keydown", function(e){ if(e.key === "Escape"){ closeModal(); closeDomList(); } });
+function tickClock(){
+  const el = document.getElementById("clock");
+  if(!el) return;
+  const o = wibParts(Date.now());
+  el.textContent = o.hour + "." + o.minute + "." + o.second + " WIB";
+}
+renderDomSel(); renderAddr(true);
+renderMute();
+tickClock(); setInterval(tickClock, 1000);
+load();
+setInterval(load, 8000);
+document.addEventListener("visibilitychange", function(){ if(document.visibilityState === "visible") load(); });
+</script>
+</body>
+</html>

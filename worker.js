@@ -579,6 +579,14 @@ export default {
       return json({ error: "unknown" }, 404);
     }
 
+    /* Halaman Temp Mail edisi NEURA: file statis public/neura.html,
+       disajikan di /neura agar alamatnya bersih. */
+    if (url.pathname === "/neura" || url.pathname === "/neura/") {
+      const u = new URL(request.url);
+      u.pathname = "/neura.html";
+      return env.ASSETS.fetch(new Request(u.toString(), request));
+    }
+
     // Sisanya = file statis (public/) lewat binding ASSETS. run_worker_first
     // di wrangler.toml bikin redirect host mail.* jalan juga untuk halaman.
     return env.ASSETS.fetch(request);
